@@ -1,6 +1,6 @@
 # LLM Automation Cookbook — copy-paste Claude (Anthropic) recipes in Python
 
-[![tests](https://github.com/yourhandle/llm-automation-cookbook/actions/workflows/ci.yml/badge.svg)](https://github.com/yourhandle/llm-automation-cookbook/actions)
+[![tests](https://github.com/skycandykey1/llm-automation-cookbook/actions/workflows/ci.yml/badge.svg)](https://github.com/skycandykey1/llm-automation-cookbook/actions)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -31,7 +31,7 @@ current models and avoid deprecated parameters.
 ## Run a recipe
 
 ```bash
-git clone https://github.com/yourhandle/llm-automation-cookbook
+git clone https://github.com/skycandykey1/llm-automation-cookbook
 cd llm-automation-cookbook
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=sk-ant-...        # Windows: setx ANTHROPIC_API_KEY ...
@@ -63,8 +63,8 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-> 💼 **Built by `Ten Cua May` — available for AI agent & automation contract work.**
-> I build agents, MCP servers, and LLM automation. → `you@example.com` · `https://calendly.com/you/intro`
+> 💼 **Built by `skycandykey1` — available for AI agent & automation contract work.**
+> I build agents, MCP servers, and LLM automation. → `skycandykey456@gmail.com` · `https://github.com/skycandykey1`
 
 <!-- After publishing (SEO):
      About: "Copy-paste Claude (Anthropic) API recipes in Python — structured output, tool use, caching, batching"
